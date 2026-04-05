@@ -1,0 +1,57 @@
+model = "gpt-5-codex"
+
+# --- Execution Control ---
+approval_mode = "auto"
+sandbox_mode = "danger-full-access"
+
+# --- Context Awareness ---
+context_files = ["agent.md", "spec.md"]
+
+# --- Model Behavior ---
+temperature = 0.1
+verbosity = "low"
+explain_changes = true
+
+# --- Development Style ---
+development_mode = "step-by-step"
+require_explanations = true
+no_full_project_generation = true
+
+# --- Architecture Constraints ---
+modular_design = true
+separation_of_concerns = true
+
+# --- Logging ---
+logging_type = "structured"
+logging_library = "pino"
+include_request_id = true
+
+# --- Error Handling ---
+custom_errors = ["AuthError", "MpesaError", "ValidationError"]
+fail_fast = true
+
+# --- Debugging ---
+enable_request_tracking = true
+log_each_step = true
+debug_mode = true
+
+# --- Storage ---
+storage_type = "json"
+storage_path = "./data/callbacks.json"
+
+# --- Testing ---
+testing_mode = "modular"
+mock_external_calls = true
+
+# --- Guardrails for Codex ---
+[guardrails]
+max_scope_per_step = "small"
+force_user_confirmation_between_steps = true
+prevent_overengineering = true
+prefer_simple_solutions = true
+
+# --- Learning Focus ---
+[learning]
+explain_why = true
+explain_flow = true
+highlight_failure_points = true
